@@ -1,0 +1,1 @@
+"""PayAssured FastAPI application."""
